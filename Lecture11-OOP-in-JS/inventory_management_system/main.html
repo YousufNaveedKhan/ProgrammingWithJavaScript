@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lec11 - Inventory Management System</title>
+</head>
+<body>
+    <h1>Inventory Management System</h1>
+    <h2>Add Product</h2>
+
+    <form id="productForm">
+        <input type="number" id="prodId" placeholder="ID e.g. 4" required /> 
+        <input type="text" id="prodName" placeholder="Product Name" required /> 
+        <input type="number" id="prodPrice" placeholder="Price (Rs.)" min="1" required /> 
+        <input type="number" id="prodStock" placeholder="Stock Qty" min="0" required />
+        
+        <button type="submit">Add Product</button>
+    </form>
+    <hr />
+
+    <h2>Inventory List</h2>
+    <div id="output"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
